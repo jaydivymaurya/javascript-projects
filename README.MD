@@ -13,7 +13,7 @@ Each project focuses on improving problem-solving skills, logic building, and un
 - Beginner to intermediate level examples
 
 ---
-#  projects names
+## projects names
  -project 1-  Generate Random Qoute 
  -project 2-  Background color changer 
  -project 3-  love calculator
